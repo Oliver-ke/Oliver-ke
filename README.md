@@ -1,18 +1,31 @@
-### Hello, Welcome to my profile! 👋 🤓
-I am a highly creative individual with extensive knowledge of web and cloud infrastructure. My experience in startups, and shipping features in dynamic, agile environments, has made me a lifelong learner, always ready to embrace challenges, identify issues, and systematically develop solutions.
+### Hi, I'm Kelechi 👋
 
-Before diving into web development, I was passionate about embedded systems, working on DIY projects with Arduino, ESP32, and similar technologies. Now my fascination with the cloud drives me to continually push my limits and expand my expertise every day.
+Backend and cloud engineer in Port Harcourt, Nigeria. I build and run production services in TypeScript and Node.js on AWS, and I've worked remotely for an Australian team since 2022.
 
+**What I work on**
 
-My youtube [Channel Link](https://www.youtube.com/@codejam9x)
+- At EveryWill I designed the Stripe billing and subscription system, own authentication and edge security on AWS, and share on-call for a platform that 25,000-30,000 families use each month.
+- AWS Certified DevOps Engineer - Professional, and an AWS Community Builder since 2022.
 
-You can always reach me on
+**Open source**
 
-- [LinkedIn](https://www.linkedin.com/in/oliver-ke)
+I learn a language by shipping in it. These were all new codebases to me, and all were merged:
 
-- [Twitter](https://twitter.com/kc_code)
+- [Perses](https://github.com/perses/perses) (CNCF, Go): designed and built the OpenSearch datasource and log query plugin.
+- [Agones](https://github.com/googleforgames/agones) (CNCF, Go): promoted the RollingUpdateFix feature gate from Beta to Stable.
+- [OpenTelemetry Ruby](https://github.com/open-telemetry/opentelemetry-ruby-contrib): took httpx instrumentation coverage from about 59% to 97.8%.
 
+**Before the cloud**
 
-#### I love teamwork and I believe our sum is greater than our parts
+I started in embedded systems, building things with Arduino and ESP32. I still enjoy knowing what happens all the way down.
 
-##### Cheers 🥂, thanks for showing up 
+**Teaching and writing**
+
+- [CodeJam on YouTube](https://www.youtube.com/@codejam9x): cloud and backend fundamentals for early-career developers.
+- Co-author of "Explore OpenSearch logs in Perses with the new data source plugin" on the OpenSearch blog.
+
+**Get in touch**
+
+[LinkedIn](https://www.linkedin.com/in/oliver-ke) · [Twitter](https://twitter.com/kc_code) · kelechioliver96@gmail.com
+
+Open to remote backend, cloud and platform roles, as a contractor or through an employer of record.
